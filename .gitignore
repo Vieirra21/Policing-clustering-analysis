@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Policing datasets
+policing_data/
+*.zip
+
+# Intermediate CSV files
+combined_policing_data.csv
+filtered_policing_data.csv
+preprocessed_policing_data.csv
+policing_reference_data.csv
+pca_policing_data.csv
+clustered_policing_data.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
